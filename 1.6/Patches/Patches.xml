@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+	
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "Soil"]</xpath>
+        <value>
+          <placeWorkers>
+            <li>SimplyRelocateSoil.PlaceWorker_Soil</li>
+          </placeWorkers>
+          <costList>
+            <SimplyRelocateSoil_SoilBag>1</SimplyRelocateSoil_SoilBag>
+          </costList>
+          <designatorDropdown>Soils</designatorDropdown>
+          <designationCategory>RelocateSoil</designationCategory>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "SoilRich"]</xpath>
+        <value>
+          <placeWorkers>
+            <li>SimplyRelocateSoil.PlaceWorker_Soil</li>
+          </placeWorkers>
+          <costList>
+            <SimplyRelocateSoil_RichSoilBag>1</SimplyRelocateSoil_RichSoilBag>
+          </costList>
+          <designatorDropdown>Soils</designatorDropdown>
+          <designationCategory>RelocateSoil</designationCategory>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "Gravel"]</xpath>
+        <value>
+          <placeWorkers>
+            <li>SimplyRelocateSoil.PlaceWorker_Soil</li>
+          </placeWorkers>
+          <costList>
+            <SimplyRelocateSoil_GravelBag>1</SimplyRelocateSoil_GravelBag>
+          </costList>
+          <designatorDropdown>Soils</designatorDropdown>
+          <designationCategory>RelocateSoil</designationCategory>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "Sand"]</xpath>
+        <value>
+          <placeWorkers>
+            <li>SimplyRelocateSoil.PlaceWorker_Soil</li>
+          </placeWorkers>
+          <costList>
+            <SimplyRelocateSoil_SandBag>1</SimplyRelocateSoil_SandBag>
+          </costList>
+          <designatorDropdown>Soils</designatorDropdown>
+          <designationCategory>RelocateSoil</designationCategory>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "DryLakeBed"]</xpath>
+        <value>
+          <placeWorkers />
+          <costList />
+          <designatorDropdown />
+          <designationCategory />
+        </value>
+      </li>
+	  
+	  <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "Gravel"]/statBases</xpath>
+        <value>
+          <WorkToBuild>100</WorkToBuild>
+          <MarketValue>0</MarketValue>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "Soil"]/statBases</xpath>
+        <value>
+          <WorkToBuild>100</WorkToBuild>
+          <MarketValue>0</MarketValue>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "SoilRich"]/statBases</xpath>
+        <value>
+          <WorkToBuild>100</WorkToBuild>
+          <MarketValue>0</MarketValue>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TerrainDef[defName = "Sand"]/statBases</xpath>
+        <value>
+          <WorkToBuild>100</WorkToBuild>
+          <MarketValue>0</MarketValue>
+        </value>
+      </li>
+
+    </operations>
+  </Operation>
+</Patch>

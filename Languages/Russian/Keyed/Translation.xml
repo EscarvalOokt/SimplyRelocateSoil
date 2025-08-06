@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SimplyRelocateSoil.AlreadyMarked>Уже отмечено для выкапывания почвы.</SimplyRelocateSoil.AlreadyMarked>
+	<SimplyRelocateSoil.Building>Постройка мешает.</SimplyRelocateSoil.Building>
+	<SimplyRelocateSoil.DesignateDrySoil>Нужно выбрать сухую почву или песок.</SimplyRelocateSoil.DesignateDrySoil>
+	<SimplyRelocateSoil.DesignateStone>Нужно выбрать камень.</SimplyRelocateSoil.DesignateStone>
+	<SimplyRelocateSoil.DesignatorLabel>Выкопать почву</SimplyRelocateSoil.DesignatorLabel>
+	<SimplyRelocateSoil.DesignatorDesc>Отмечает область для выкопки мешков с почвой колонистами.</SimplyRelocateSoil.DesignatorDesc>
+	<SimplyRelocateSoil.StackSizeLabel>Лимит стака мешков с почвой:</SimplyRelocateSoil.StackSizeLabel>
+</LanguageData>

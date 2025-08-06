@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SimplyRelocateSoil.AlreadyMarked>Вже позначено для викопування ґрунту.</SimplyRelocateSoil.AlreadyMarked>
+	<SimplyRelocateSoil.Building>Будівля заважає.</SimplyRelocateSoil.Building>
+	<SimplyRelocateSoil.DesignateDrySoil>Потрібно вибрати сухий ґрунт або пісок.</SimplyRelocateSoil.DesignateDrySoil>
+	<SimplyRelocateSoil.DesignateStone>Потрібно вибрати камінь.</SimplyRelocateSoil.DesignateStone>
+	<SimplyRelocateSoil.DesignatorLabel>Викопати ґрунт</SimplyRelocateSoil.DesignatorLabel>
+	<SimplyRelocateSoil.DesignatorDesc>Позначає область для викопування мішків з ґрунтом колоністами.</SimplyRelocateSoil.DesignatorDesc>
+	<SimplyRelocateSoil.StackSizeLabel>Ліміт стака мішків з ґрунтом:</SimplyRelocateSoil.StackSizeLabel>
+</LanguageData>

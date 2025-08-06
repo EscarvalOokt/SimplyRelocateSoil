@@ -6,4 +6,5 @@
 	<SimplyRelocateSoil.DesignateStone>Must designate stone.</SimplyRelocateSoil.DesignateStone>
 	<SimplyRelocateSoil.DesignatorLabel>Dig up Soil</SimplyRelocateSoil.DesignatorLabel>
 	<SimplyRelocateSoil.DesignatorDesc>Marks an area for colonists to dig up bags of soil.</SimplyRelocateSoil.DesignatorDesc>
+	<SimplyRelocateSoil.StackSizeLabel>Soil bags stack limit:</SimplyRelocateSoil.StackSizeLabel>
 </LanguageData>

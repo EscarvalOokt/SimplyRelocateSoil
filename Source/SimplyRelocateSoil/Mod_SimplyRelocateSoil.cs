@@ -22,7 +22,7 @@ namespace SimplyRelocateSoil
             Listing_Standard listing = new Listing_Standard();
             listing.Begin(inRect);
 
-            listing.Label("Soil bags stack limit:");
+            listing.Label("SimplyRelocateSoil.StackSizeLabel".Translate());
             listing.IntEntry(ref Settings.BagsStackLimit, ref _buffer_BagsStackLimit);
 
             int clamped = Mathf.Clamp(Settings.BagsStackLimit, 1, 100);
