@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef Name="SoilBagBase" Abstract="True">
+		<thingClass>SimplyRelocateSoil.Thing_SoilBag</thingClass>
+		<category>Item</category>
+		<altitudeLayer>Item</altitudeLayer>
+		<drawerType>MapMeshOnly</drawerType>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<randomizeRotationOnSpawn>false</randomizeRotationOnSpawn>
+		<label>soil bag</label>
+		<description>Portable bags of soil.</description>
+		<drawGUIOverlay>true</drawGUIOverlay>
+		<selectable>true</selectable>
+		<designateHaulable>true</designateHaulable>
+		<alwaysHaulable>true</alwaysHaulable>
+		<saveCompressible>true</saveCompressible>
+		<stackLimit>1</stackLimit>
+		<tradeability>None</tradeability>
+		<resourceReadoutPriority>Middle</resourceReadoutPriority>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Flammability>0</Flammability>
+			<Beauty>-8</Beauty>
+			<BeautyOutdoors>0</BeautyOutdoors>
+			<Cleanliness>-2</Cleanliness>
+			<Mass>10</Mass>
+		</statBases>
+		<pathCost>42</pathCost>
+		<thingCategories>
+			<li>Soils</li>
+		</thingCategories>
+	</ThingDef>
+	
+	<ThingDef ParentName="SoilBagBase">
+		<defName>SimplyRelocateSoil_SoilBag</defName>
+		<label>soil</label>
+		<graphicData>
+			<texPath>RegularSoilBag</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="SoilBagBase">
+		<defName>SimplyRelocateSoil_RichSoilBag</defName>
+		<label>rich soil</label>
+		<graphicData>
+			<texPath>RichSoilBag</texPath>
+		</graphicData>
+	</ThingDef>
+	
+	<ThingDef ParentName="SoilBagBase">
+		<defName>SimplyRelocateSoil_GravelBag</defName>
+		<label>stony soil</label>
+		<graphicData>
+			<texPath>StonySoilBag</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="SoilBagBase">
+		<defName>SimplyRelocateSoil_SandBag</defName>
+		<label>sand</label>
+		<graphicData>
+			<texPath>SandBag</texPath>
+		</graphicData>
+	</ThingDef>
+
+	<DesignationDef>
+		<defName>Designation_Dig</defName>
+		<texturePath>Designations/Mine</texturePath>
+		<targetType>Cell</targetType>
+	</DesignationDef>
+
+	<JobDef>
+		<defName>Job_Dig</defName>
+		<driverClass>SimplyRelocateSoil.JobDriver_Dig</driverClass>
+		<reportString>gathering bags of soil.</reportString>
+		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+	</JobDef>
+
+	<WorkGiverDef>
+		<defName>Dig</defName>
+		<label>gather bags of soil</label>
+		<giverClass>SimplyRelocateSoil.WorkGiver_Dig</giverClass>
+		<workType>PlantCutting</workType>
+		<priorityInType>40</priorityInType>
+		<verb>gather bags of soil</verb>
+		<gerund>gathering bags of soil</gerund>
+		<scanThings>false</scanThings>
+		<scanCells>true</scanCells>
+		<requiredCapacities>
+			<li>Manipulation</li>
+		</requiredCapacities>
+	</WorkGiverDef>
+	
+	<DesignationCategoryDef>
+        <defName>RelocateSoil</defName>
+        <label>relocate soil</label>
+        <description>Relocate soil</description>
+        <order>0</order>
+        <specialDesignatorClasses>
+            <li>SimplyRelocateSoil.Designator_Dig</li>
+        </specialDesignatorClasses>
+    </DesignationCategoryDef>
+	
+	<DesignatorDropdownGroupDef>
+		<defName>Soils</defName>
+	</DesignatorDropdownGroupDef>
+  
+	<ThingCategoryDef>
+		<defName>Soils</defName>
+		<label>bags of soil</label>
+		<parent>Root</parent>
+		<iconPath>RegularSoilBag</iconPath>
+		<resourceReadoutRoot>true</resourceReadoutRoot>
+    </ThingCategoryDef>
+
+</Defs>

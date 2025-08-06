@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<SimplyRelocateSoil.AlreadyMarked>Already marked for digging up soil.</SimplyRelocateSoil.AlreadyMarked>
+	<SimplyRelocateSoil.Building>Building in the way.</SimplyRelocateSoil.Building>
+	<SimplyRelocateSoil.DesignateDrySoil>Must designate dry soil or sand.</SimplyRelocateSoil.DesignateDrySoil>
+	<SimplyRelocateSoil.DesignateStone>Must designate stone.</SimplyRelocateSoil.DesignateStone>
+	<SimplyRelocateSoil.DesignatorLabel>Dig up Soil</SimplyRelocateSoil.DesignatorLabel>
+	<SimplyRelocateSoil.DesignatorDesc>Marks an area for colonists to dig up bags of soil.</SimplyRelocateSoil.DesignatorDesc>
+</LanguageData>
