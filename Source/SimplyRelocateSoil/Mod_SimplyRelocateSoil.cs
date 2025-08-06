@@ -14,6 +14,7 @@ namespace SimplyRelocateSoil
         {
             Settings = GetSettings<Settings_SimplyRelocateSoil>();
             _buffer_BagsStackLimit = Settings.BagsStackLimit.ToString();
+            Log.Message($"[SimplyRelocateSoil] Initialized");
         }
 
         public override void DoSettingsWindowContents(Rect inRect)
