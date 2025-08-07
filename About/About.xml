@@ -6,7 +6,7 @@
 		<li>1.5</li>
 		<li>1.6</li>
 	</supportedVersions>
-	<packageId>Escarval.SimplyRelocateSoil</packageId>
+	<packageId>escarval.simplyrelocatesoil</packageId>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
@@ -26,56 +26,25 @@
 		<li>Mlie.ConsistentMapStone</li>
 	</loadAfter>
 	<description>
-[h1]Description[/h1]
-Have you ever wished you could dig up soil or sand and move it wherever you please? With Simply Relocate Soil, you can! This mod lets you dig up different types of terrain, collect them into bags, and then place them somewhere else. Perfect for creating fertile farmland exactly where you need it or shaping your colony in new ways.
+Simply Relocate Soil allows you to dig up various types of terrain, pack them into bags, and place them wherever you want.
 
-[h1]How to Use[/h1]
-[list]
-[*]Mark any tile of Rich, Stony, Lichen Covered or Regular Soil, or Sand. Your colonists will dig it up and store it as a bag in your stockpile.
-[*]Each type of terrain is stored in its own bag (Lichen Covered Soil stored as Regular Soil Bag).
-[*]Once you have bags in storage, just select the corresponding terrain from the “Relocate Soil” category to place it.
-[/list]
+How to Use:
+- Select a tile of diggable terrain using the designator under the “Relocate Soil” category. Colonists will dig it up and store the soil in bags in your stockpile.
+- To place soil, select the corresponding terrain from the dropdown under the same category.
+- Only specific terrain types can be dug up:
 
-[h1]Requirements[/h1]
-[list]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
-[*][url=https://steamcommunity.com/workshop/filedetails/?id=3248599795]Consistent Map Stone[/url]
-[/list]
+  • Rich Soil Bags – from: Rich Soil, Riverbank
+  • Regular Soil Bags – from: Soil, Lichen-covered Soil, Glowforest Soil, Grassland Soil
+  • Stony Soil Bags – from: Stony Soil
+  • Sand Bags – from: Sand
 
-[h1]Compatibility[/h1]
-[list]
-[*]Works with the base game and any DLC.
-[*]This mod can be safely added to existing saves. However, on maps generated without the Consistent Map Stone, stone types uncovered after digging may not match those in the rest of the map.
-[*]Might not be compatible with other mods that change terrain definitions.
-[/list]
+Settings:
+- Soil Bag Stack Limit – configurable via mod settings (default: 1, range: 1–100)
 
-[h1]Known Issues[/h1]
-[list]
-[*]None so far. Please report any bugs or unexpected behavior in the comments.
-[/list]
-
-[h1]Comparison with Soil Relocation Framework[/h1]
-If you are familiar with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3248607572]Soil Relocation Framework[/url], you might notice similar functions in this mod. However, Simply Relocate Soil offers a different approach that focuses on simplicity and balance. Here are the main differences:
-[list]
-[h3]Soil in Bags[/h3]
-Each bag of soil occupies its own tile (stack limit: 1). You can NOT stack multiple bags on the same cell. Also digging up takes significantly more effort, making it less trivial to strip large swaths of terrain quickly. This mechanic forces you to “pay” with storage space for the convenience of moving soil around and prevents mass-exploiting soil removal for fireproofing or other exploits, since you’ll need to allocate enough storage space and pawns to haul each bag.
-[h3]No Overwriting Existing Soil[/h3]
-You cannot empty a soil bag onto a tile that already has soil. This prevents players from endlessly “disposing” of bags in one spot. By disallowing it, the mod maintains a more balanced approach.
-[h3]Limited Diggable Terrain[/h3]
-[list]
-[*]Only five types of terrain can be dug up: Normal Soil, Rich Soil, Stony Soil, Lichen-Covered Soil, and Sand.
-[*]“Wet” terrains (such as marshy or muddy soil) and ice cannot be dug. However, players can still use moisture pumps to dry out those tiles (turning them into diggable soil types) if they really want to relocate that land.
-[/list]
-[h3]Plants Are Properly Handled[/h3]
-Any plants on the target cell are actually cut down by colonists before the soil is removed, rather than simply vanishing.
-[/list]
-
-[h1]Who is this mod for?[/h1]
-[list]
-[*]Players who want the ability to dig and relocate soil without extra features that might imbalance the game.
-[*]Those looking for a more straightforward, balance-focused approach, where you pay with the space that soil bags occupy and time to haul them rather than just moving soil freely.
-[/list]
-
-By focusing on these mechanics, Relocate Soil keeps the game balanced while still giving you the freedom to reshape your colony’s terrain as you see fit. Enjoy!
+Compatibility:
+- Compatible with the base game and any DLC.
+- Safe to add to existing saves.
+- On maps generated without Consistent Map Stone, uncovered stone may not match the rest of the map.
+- May conflict with mods that modify terrain definitions.
 	</description>
 </ModMetaData>
